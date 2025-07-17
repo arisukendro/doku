@@ -1,0 +1,63 @@
+services:
+  # === MYSQL SERVER ===
+  mysql_server:
+    image: mysql:8.0
+    container_name: mysql_server
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root1234
+      MYSQL_DATABASE: doku_db
+      MYSQL_USER: doku_user
+      MYSQL_PASSWORD: doku1234
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./docker-config/doku.sql:/docker-entrypoint-initdb.d/doku.sql:ro
+    networks:
+      - db_net
+
+  # === PHPMYADMIN ===
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: phpmyadmin
+    restart: always
+    ports:
+      - "49100:80"
+    environment:
+      PMA_HOST: mysql_server
+      PMA_PORT: 3306
+    depends_on:
+      - mysql_server
+    networks:
+      - db_net
+
+  # === DOKU (CODEIGNITER APP) ===
+  doku:
+    build:
+      context: .
+      dockerfile: docker-config/Dockerfile
+    container_name: doku_app
+    restart: always
+    ports:
+      - "49101:80"
+    volumes:
+      - ./:/var/www/html
+      - ./docker-config/php.ini:/usr/local/etc/php/conf.d/99-upload.ini
+      - ./docker-config/vhost.conf:/etc/apache2/sites-enabled/000-default.conf
+      - ./docker-config/apache.conf:/etc/apache2/conf-enabled/docker-override.conf
+    depends_on:
+      - mysql_server
+    networks:
+      - doku_net
+      - db_net
+
+# === NETWORK DEFINISI ===
+networks:
+  db_net:
+    name: db_net
+  doku_net:
+    name: doku_net   
+
+# === VOLUME DEFINISI ===
+volumes:
+  db_data:
+

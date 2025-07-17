@@ -1,0 +1,412 @@
+DEBUG - 2025-07-02 01:44:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 01:54:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 01:55:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 01:55:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 01:56:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 01:56:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:07:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:07:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-02 02:07:57 --> [DEPRECATED] Creation of dynamic property App\Controllers\SuratMasuk::$notifikasiModel is deprecated in APPPATH/Controllers/SuratMasuk.php on line 19.
+ 1 SYSTEMPATH/CodeIgniter.php(903): App\Controllers\SuratMasuk->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:07:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:08:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:09:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:10:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:10:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:14:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:21:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:21:28 --> ErrorException: require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/tcpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/Views/surat_keluar/print_pdf.php on line 3.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/tcpdf.php): Failed to open stream: No such file or directory', '/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php', 3)
+ 2 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 3 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 4 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 6 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:21:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:21:37 --> ErrorException: require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/tcpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/Views/surat_keluar/print_pdf.php on line 3.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/tcpdf.php): Failed to open stream: No such file or directory', '/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php', 3)
+ 2 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 3 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 4 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 6 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:21:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:21:38 --> ErrorException: require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/tcpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/Views/surat_keluar/print_pdf.php on line 3.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/tcpdf.php): Failed to open stream: No such file or directory', '/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php', 3)
+ 2 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 3 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 4 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 6 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:23:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:26:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:26:50 --> ErrorException: require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/tcpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/Views/surat_keluar/print_pdf.php on line 3.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/tcpdf.php): Failed to open stream: No such file or directory', '/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php', 3)
+ 2 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 3 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 4 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 6 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:36:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:36:08 --> ErrorException: require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/src/tcpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/Views/surat_keluar/print_pdf.php on line 3.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/src/tcpdf.php): Failed to open stream: No such file or directory', '/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php', 3)
+ 2 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 3 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 4 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 6 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:36:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:36:45 --> ErrorException: require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/src/tcpdf.php): Failed to open stream: No such file or directory
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/Views/surat_keluar/print_pdf.php on line 3.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(/home/bersama/Public_html/doku/app/ThirdParty/tcpdf/src/tcpdf.php): Failed to open stream: No such file or directory', '/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php', 3)
+ 2 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 3 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 4 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 6 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:37:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:37:15 --> Error: Class "Com\Tecnick\Pdf\ClassObjects" not found
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/src/Tcpdf.php on line 50.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 5 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:45:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:45:39 --> Error: Class "Com\Tecnick\Pdf\ClassObjects" not found
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/src/Tcpdf.php on line 50.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 5 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:49:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:49:16 --> Error: Class "Com\Tecnick\Pdf\ClassObjects" not found
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/src/Tcpdf.php on line 50.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 5 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:52:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:53:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 02:54:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:54:10 --> Error: Class "Com\Tecnick\Pdf\ClassObjects" not found
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/src/Tcpdf.php on line 50.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 5 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 02:55:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 02:55:14 --> Error: Class "Com\Tecnick\Pdf\ClassObjects" not found
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/src/Tcpdf.php on line 50.
+ 1 APPPATH/Views/surat_keluar/print_pdf.php(3): require_once()
+ 2 SYSTEMPATH/View/View.php(224): include('/home/bersama/Public_html/doku/app/Views/surat_keluar/print_pdf.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('surat_keluar/print_pdf', [], true)
+ 5 APPPATH/Controllers/SuratKeluar.php(242): view('surat_keluar/print_pdf', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\SuratKeluar->print()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SuratKeluar))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 03:00:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:00:55 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:00:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:00:56 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:08 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:09 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:11 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:12 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:13 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:16 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:21 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:25 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:06:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:06:25 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:11:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:11:29 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:11:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:11:31 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:12:36 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:12:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:12:50 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:12:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:12:51 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:14:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:14:12 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:14:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:14:13 --> ErrorException: Array and string offset access syntax with curly braces is no longer supported
+[Method: GET, Route: suratkeluar/print]
+in APPPATH/ThirdParty/tcpdf/tcpdf.php on line 16900.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+DEBUG - 2025-07-02 03:16:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:16:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-02 03:16:38 --> [DEPRECATED] Creation of dynamic property App\Controllers\SuratMasuk::$notifikasiModel is deprecated in APPPATH/Controllers/SuratMasuk.php on line 19.
+ 1 SYSTEMPATH/CodeIgniter.php(903): App\Controllers\SuratMasuk->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 03:16:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:17:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-02 03:17:01 --> [DEPRECATED] Creation of dynamic property App\Controllers\SuratMasuk::$notifikasiModel is deprecated in APPPATH/Controllers/SuratMasuk.php on line 19.
+ 1 SYSTEMPATH/CodeIgniter.php(903): App\Controllers\SuratMasuk->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 03:17:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:17:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:19:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:19:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:19:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:20:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 03:20:49 --> Error: Call to a member function isValid() on null
+[Method: POST, Route: kegiatan/upload/22/gambar]
+in APPPATH/Controllers/Kegiatan.php on line 145.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Kegiatan->upload('22', 'gambar')
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kegiatan))
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 03:22:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:22:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:23:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:23:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:31:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:31:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:31:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:32:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:32:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:32:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:40:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:44:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:48:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:48:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:48:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-02 03:48:37 --> [DEPRECATED] Creation of dynamic property App\Controllers\SuratMasuk::$notifikasiModel is deprecated in APPPATH/Controllers/SuratMasuk.php on line 19.
+ 1 SYSTEMPATH/CodeIgniter.php(903): App\Controllers\SuratMasuk->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 03:48:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:48:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:49:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:49:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:52:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:52:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:52:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:52:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:53:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 03:53:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:11:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:11:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:12:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:19:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:23:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-02 04:23:15 --> [DEPRECATED] Creation of dynamic property App\Controllers\SuratMasuk::$notifikasiModel is deprecated in APPPATH/Controllers/SuratMasuk.php on line 19.
+ 1 SYSTEMPATH/CodeIgniter.php(903): App\Controllers\SuratMasuk->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 04:23:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:23:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:23:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-07-02 04:23:54 --> Error: Call to a member function isValid() on null
+[Method: POST, Route: kegiatan/upload/22/gambar]
+in APPPATH/Controllers/Kegiatan.php on line 145.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Kegiatan->upload('22', 'gambar')
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kegiatan))
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(62): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-07-02 04:34:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:39:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 04:39:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-07-02 07:09:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
