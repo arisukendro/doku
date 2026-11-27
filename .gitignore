@@ -1,0 +1,20 @@
+# Konfigurasi & kredensial lokal server
+.env
+
+# Data persisten & storage Docker
+_data/
+writable/
+public/uploads/
+
+# Composer dependencies (gunakan composer.phar jika ada perubahan)
+vendor/
+
+# Android build & gradle cache
+android-app/.gradle/
+android-app/**/build/
+android-app/build-output/
+
+# File sistem / log
+.DS_Store
+Thumbs.db
+*.log

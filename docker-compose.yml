@@ -1,0 +1,32 @@
+services:
+  # === DOKU (CODEIGNITER APP) ===
+  doku:
+    build:
+      context: .
+      dockerfile: docker-config/Dockerfile
+    container_name: doku_app
+    restart: always
+    ports:
+      - "49101:80"
+    environment:
+      TZ: Asia/Jakarta
+    volumes:
+      # SOURCE CODE (READ ONLY)
+      - ./:/var/www/html:ro
+
+      # STORAGE EKSTERNAL
+      - ./_data/writable:/var/www/html/writable
+      - ./_data/uploads:/var/www/html/public/uploads
+
+      # CONFIG
+      - ./docker-config/php.ini:/usr/local/etc/php/conf.d/99-upload.ini
+      - ./docker-config/vhost.conf:/etc/apache2/sites-enabled/000-default.conf
+      - ./docker-config/apache.conf:/etc/apache2/conf-enabled/docker-override.conf
+      - /etc/localtime:/etc/localtime:ro
+    networks:
+      - backend
+
+# === NETWORK DEFINISI ===
+networks:
+  backend:
+    external: true
